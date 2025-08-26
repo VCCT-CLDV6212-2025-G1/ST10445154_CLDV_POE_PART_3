@@ -1,0 +1,16 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+<h1>CLDVPOEPART1</h1>
+<ul>
+    <li><a asp-controller="Table" asp-action="Customers">Manage Customers (Table Storage)</a></li>
+    <li><a asp-controller="Table" asp-action="Products">Manage Products (Table Storage)</a></li>
+    <li><a asp-controller="Blob" asp-action="Index">Manage Images (Blob Storage)</a></li>
+    <li><a asp-controller="Queue" asp-action="Index">Manage Orders (Queue Storage)</a></li>
+    <li><a asp-controller="File" asp-action="Index">Manage Contracts (File Storage)</a></li>
+</ul>

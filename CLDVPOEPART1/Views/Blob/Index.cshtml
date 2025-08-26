@@ -1,0 +1,15 @@
+﻿@model List<Uri>
+<h2>Images in Blob Storage</h2>
+<form asp-action="Upload" method="post" enctype="multipart/form-data">
+    <input type="file" name="file" accept="image/*" />
+    <button type="submit">Upload Image</button>
+</form>
+<div>
+    @foreach (var uri in Model)
+    {
+        <div>
+            <img src="@uri" alt="Uploaded Image" style="max-width: 300px; margin: 10px;" />
+            <p>@uri</p>
+        </div>
+    }
+</div>

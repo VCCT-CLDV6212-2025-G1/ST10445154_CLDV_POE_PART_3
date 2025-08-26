@@ -1,0 +1,12 @@
+﻿@model List<string>
+<h2>Dummy Contracts in File Storage</h2>
+<form asp-action="Upload" method="post" enctype="multipart/form-data">
+    <input type="file" name="file" />
+    <button type="submit">Upload Contract</button>
+</form>
+<ul>
+    @foreach (var file in Model)
+    {
+        <li>@file</li>
+    }
+</ul>

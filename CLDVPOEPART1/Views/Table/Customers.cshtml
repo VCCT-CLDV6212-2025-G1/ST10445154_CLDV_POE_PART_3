@@ -1,0 +1,13 @@
+﻿@model List<CLDVPOEPART1.Models.Customer>
+<h2>Customers</h2>
+<form asp-action="AddCustomer" method="post">
+    <input name="Name" placeholder="Name" />
+    <input name="Email" placeholder="Email" />
+    <button type="submit">Add Customer</button>
+</form>
+<ul>
+    @foreach (var c in Model)
+    {
+        <li>@c.Name - @c.Email</li>
+    }
+</ul>
