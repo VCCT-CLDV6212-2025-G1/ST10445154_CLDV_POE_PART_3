@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CLDVPOEPART1", "CLDVPOEPART1\CLDVPOEPART1.csproj", "{119B8799-B3C8-430F-A606-C393AC4F92A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CLDVPOEPART2", "CLDVPOEPART2\CLDVPOEPART2.csproj", "{50C4A547-1673-E9B4-613B-70C81FE5C8A4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{119B8799-B3C8-430F-A606-C393AC4F92A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{119B8799-B3C8-430F-A606-C393AC4F92A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{119B8799-B3C8-430F-A606-C393AC4F92A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{119B8799-B3C8-430F-A606-C393AC4F92A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50C4A547-1673-E9B4-613B-70C81FE5C8A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50C4A547-1673-E9B4-613B-70C81FE5C8A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50C4A547-1673-E9B4-613B-70C81FE5C8A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50C4A547-1673-E9B4-613B-70C81FE5C8A4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C31C1309-F112-4E70-8EB1-8315C56FFC43}
+	EndGlobalSection
+EndGlobal
